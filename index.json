@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "updated": "2026-12-13",
+ "kinds": [
+  {
+   "kind": "templates",
+   "catalog": "catalog/templates.json",
+   "count": 200,
+   "blurb": "Ready-made edits for reels, vlogs, tutorials and shop launches"
+  },
+  {
+   "kind": "thumbnails",
+   "catalog": "catalog/thumbnails.json",
+   "count": 300,
+   "blurb": "Click-worthy YouTube thumbnail layouts"
+  },
+  {
+   "kind": "effects",
+   "catalog": "catalog/effects.json",
+   "count": 200,
+   "blurb": "Light leaks, sparkle, weather, frames, stitch textures and more"
+  },
+  {
+   "kind": "filters",
+   "catalog": "catalog/filters.json",
+   "count": 300,
+   "blurb": "Colour grades from film stocks to pastel dreams"
+  },
+  {
+   "kind": "fonts",
+   "catalog": "catalog/fonts.json",
+   "count": 281,
+   "blurb": "Open-licence typefaces for titles and captions"
+  },
+  {
+   "kind": "themes",
+   "catalog": "catalog/themes.json",
+   "count": 100,
+   "blurb": "Recolour VidJem, with particles drifting behind the glass"
+  },
+  {
+   "kind": "skins",
+   "catalog": "catalog/skins.json",
+   "count": 100,
+   "blurb": "New finishes for the Sound and Mic Studio"
+  }
+ ],
+ "featured": [
+  {
+   "title": "Hook them in one second",
+   "line": "Ten scroll-stopping openers, ready for your clips",
+   "kicker": "New templates",
+   "item": "templates/stp_hook_stop_scroll",
+   "colors": [
+    4280949598,
+    4294917503
+   ]
+  },
+  {
+   "title": "A theme for every mood",
+   "line": "Recolour VidJem, with hearts, petals, snow or yarn drifting behind",
+   "kicker": "Themes",
+   "item": "themes/sthm_rose_hearts",
+   "colors": [
+    4293943954,
+    4289960690
+   ]
+  },
+  {
+   "title": "Film looks, made original",
+   "line": "Thirty grading collections, three hundred looks",
+   "kicker": "Filters",
+   "item": "filters/sfl_cine_500t",
+   "colors": [
+    4279509823,
+    4294947706
+   ]
+  },
+  {
+   "title": "Stitch & Yarn effects",
+   "line": "Knit, granny grid, cross stitch and lace, right on your video",
+   "kicker": "Effects",
+   "item": "effects/sfx_knit_texture",
+   "colors": [
+    4294937280,
+    4294955642
+   ]
+  },
+  {
+   "title": "Thumbnails that get the click",
+   "line": "Thirty layouts in ten looks each",
+   "kicker": "Thumbnails",
+   "item": "thumbnails/sth_hero_right_candy",
+   "colors": [
+    4285141451,
+    4294956091
+   ]
+  },
+  {
+   "title": "Handwriting, script and display",
+   "line": "281 open-licence fonts",
+   "kicker": "Fonts",
+   "item": "fonts/sf_satisfy",
+   "colors": [
+    4283053959,
+    4294286016
+   ]
+  },
+  {
+   "title": "Holidays all year round",
+   "line": "Christmas, Valentine's, birthdays and every season",
+   "kicker": "Templates",
+   "item": "templates/stp_holiday_christmas",
+   "colors": [
+    4284093986,
+    4294951237
+   ]
+  },
+  {
+   "title": "Studio skins",
+   "line": "New faceplates and meter colours for Sound and Mic Studio",
+   "kicker": "Skins",
+   "item": "skins/ssk_blush_aurora",
+   "colors": [
+    4286472913,
+    4284143816
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "title": "New this week",
+   "line": "Fresh in the Store",
+   "items": [
+    "templates/stp_hook_nobody_told",
+    "templates/stp_reveal_bloom_cardi",
+    "templates/stp_haul_market_finds",
+    "templates/stp_market_christmas_fair",
+    "templates/stp_cozy_sunday_slow",
+    "templates/stp_ba_frogged",
+    "templates/stp_steps_granny_square",
+    "templates/stp_gift_new_baby",
+    "templates/stp_holiday_valentine",
+    "templates/stp_diary_lilac_page",
+    "templates/stp_kinetic_make_it",
+    "templates/stp_cine_seasons",
+    "templates/stp_quote_hands",
+    "templates/stp_top_tools",
+    "templates/stp_collage_bubblegum",
+    "templates/stp_drop_stash_flash",
+    "templates/stp_shop_restock",
+    "templates/stp_bts_photo_shoot",
+    "templates/stp_facts_word",
+    "templates/stp_quick_portrait_wip",
+    "effects/sfx_sunrise_leak",
+    "effects/sfx_wish_stars",
+    "effects/sfx_gold_map",
+    "effects/sfx_mirror_right"
+   ]
+  },
+  {
+   "title": "Editors' picks",
+   "line": "Our favourite templates",
+   "items": [
+    "templates/stp_reveal_sunburst",
+    "templates/stp_cozy_rainy_day",
+    "templates/stp_cine_the_blanket",
+    "templates/stp_diary_linen",
+    "templates/stp_kinetic_make_it",
+    "templates/stp_ba_blocking",
+    "templates/stp_market_saturday_stall",
+    "templates/stp_collage_lemonade",
+    "templates/stp_quote_progress",
+    "templates/stp_steps_magic_ring",
+    "templates/stp_drop_yarn_bomb",
+    "templates/stp_shop_new_drop"
+   ]
+  },
+  {
+   "title": "Cosy season",
+   "line": "Warm grades, soft glows and falling snow",
+   "items": [
+    "filters/sfl_oatmeal",
+    "filters/sfl_cinnamon",
+    "filters/sfl_chai_latte",
+    "filters/sfl_hot_cocoa",
+    "filters/sfl_maple",
+    "effects/sfx_snowfall",
+    "effects/sfx_pink_bloom",
+    "effects/sfx_gold_bloom",
+    "effects/sfx_lilac_bloom",
+    "templates/stp_cozy_rainy_day",
+    "templates/stp_cozy_sunday_slow",
+    "templates/stp_cozy_candle_light",
+    "templates/stp_cozy_first_snow",
+    "themes/sthm_honey_yarn"
+   ]
+  },
+  {
+   "title": "Pastel everything",
+   "line": "Soft colour for soft makes",
+   "items": [
+    "filters/sfl_lilac_milk",
+    "filters/sfl_rose_milk",
+    "filters/sfl_mint_milk",
+    "filters/sfl_sky_milk",
+    "filters/sfl_butter_milk",
+    "filters/sfl_unicorn",
+    "themes/sthm_lilac_sparkle",
+    "themes/sthm_lilac_hearts",
+    "themes/sthm_lilac_glow",
+    "themes/sthm_lilac_butterflies",
+    "themes/sthm_lavender_sparkle",
+    "themes/sthm_lavender_hearts"
+   ]
+  },
+  {
+   "title": "For your shop",
+   "line": "Launch, restock and sell",
+   "items": [
+    "templates/stp_shop_new_drop",
+    "templates/stp_shop_restock",
+    "templates/stp_shop_preorder",
+    "templates/stp_shop_pattern_sale",
+    "templates/stp_shop_kit_launch",
+    "templates/stp_shop_limited",
+    "thumbnails/sth_price_tag_sunset",
+    "thumbnails/sth_price_tag_butter",
+    "thumbnails/sth_price_tag_cream_serif",
+    "thumbnails/sth_price_tag_candy",
+    "thumbnails/sth_price_tag_peach",
+    "thumbnails/sth_price_tag_lemon_burst"
+   ]
+  },
+  {
+   "title": "Stitch & Yarn",
+   "line": "Crochet textures and borders",
+   "items": [
+    "effects/sfx_knit_texture",
+    "effects/sfx_granny_grid",
+    "effects/sfx_cross_stitch",
+    "effects/sfx_yarn_threads",
+    "effects/sfx_felt",
+    "effects/sfx_lace_vignette",
+    "effects/sfx_woven",
+    "effects/sfx_chain_border",
+    "effects/sfx_pom_pom_dots",
+    "effects/sfx_stitch_marker"
+   ]
+  },
+  {
+   "title": "Script and handwriting",
+   "line": "Fonts with a human touch",
+   "items": [
+    "fonts/sf_satisfy",
+    "fonts/sf_yellowtail",
+    "fonts/sf_rougescript",
+    "fonts/sf_mrssaintdelafield",
+    "fonts/sf_herrvonmuellerhoff",
+    "fonts/sf_petitformalscript",
+    "fonts/sf_amaticsc",
+    "fonts/sf_patrickhand",
+    "fonts/sf_gochihand",
+    "fonts/sf_kalam",
+    "fonts/sf_architectsdaughter",
+    "fonts/sf_coveredbyyourgrace"
+   ]
+  },
+  {
+   "title": "Big, bold titles",
+   "line": "Display fonts that shout",
+   "items": [
+    "fonts/sf_chewy",
+    "fonts/sf_rubikbubbles",
+    "fonts/sf_rye",
+    "fonts/sf_sancreek",
+    "fonts/sf_ultra",
+    "fonts/sf_carterone",
+    "fonts/sf_sniglet",
+    "fonts/sf_coiny",
+    "fonts/sf_bungeeshade",
+    "fonts/sf_rubikwetpaint",
+    "fonts/sf_rubikbeastly",
+    "fonts/sf_kavoon"
+   ]
+  },
+  {
+   "title": "Film stocks",
+   "line": "Original film looks",
+   "items": [
+    "filters/sfl_daylight_100",
+    "filters/sfl_studio_160",
+    "filters/sfl_golden_200",
+    "filters/sfl_street_400",
+    "filters/sfl_night_800t",
+    "filters/sfl_slide_64",
+    "filters/sfl_expired_01",
+    "filters/sfl_cine_250d",
+    "filters/sfl_cine_500t",
+    "filters/sfl_instant_square"
+   ]
+  },
+  {
+   "title": "Thumbnail starters",
+   "line": "One of every layout",
+   "items": [
+    "thumbnails/sth_split_panel_lilac_pop",
+    "thumbnails/sth_hero_right_cream_serif",
+    "thumbnails/sth_bottom_bar_grape",
+    "thumbnails/sth_polaroid_pair_oat",
+    "thumbnails/sth_before_after_paper",
+    "thumbnails/sth_circle_portrait_blush",
+    "thumbnails/sth_big_number_noir_gold",
+    "thumbnails/sth_centre_banner_coral_reef",
+    "thumbnails/sth_magazine_pistachio",
+    "thumbnails/sth_tutorial_card_midnight",
+    "thumbnails/sth_three_up_candy",
+    "thumbnails/sth_diagonal_steel",
+    "thumbnails/sth_neon_glow_royal",
+    "thumbnails/sth_price_tag_sunset",
+    "thumbnails/sth_speech_bubble_cherry"
+   ]
+  },
+  {
+   "title": "Beat-ready",
+   "line": "Effects that move with the music",
+   "items": [
+    "effects/sfx_bass_punch",
+    "effects/sfx_beat_bloom",
+    "effects/sfx_beat_pink_flash",
+    "effects/sfx_beat_split",
+    "effects/sfx_bass_shake",
+    "effects/sfx_beat_vignette",
+    "effects/sfx_bass_glow_ring",
+    "effects/sfx_beat_mono",
+    "effects/sfx_beat_hue",
+    "effects/sfx_bass_tunnel"
+   ]
+  },
+  {
+   "title": "Studio skins",
+   "line": "Refinish the hardware",
+   "items": [
+    "skins/ssk_porcelain_sunset",
+    "skins/ssk_cloud_aurora",
+    "skins/ssk_mint_desk_neon",
+    "skins/ssk_sage_panel_classic",
+    "skins/ssk_lavender_sunset",
+    "skins/ssk_paper_aurora",
+    "skins/ssk_sand_neon",
+    "skins/ssk_seafoam_classic",
+    "skins/ssk_frost_sunset",
+    "skins/ssk_pistachio_aurora",
+    "skins/ssk_periwinkle_neon",
+    "skins/ssk_chalk_classic"
+   ]
+  }
+ ]
+}
