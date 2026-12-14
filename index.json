@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "kinds": [
   {
    "kind": "templates",
@@ -11,20 +11,56 @@
   {
    "kind": "thumbnails",
    "catalog": "catalog/thumbnails.json",
-   "count": 300,
+   "count": 400,
    "blurb": "Click-worthy YouTube thumbnail layouts"
   },
   {
    "kind": "effects",
    "catalog": "catalog/effects.json",
-   "count": 200,
+   "count": 400,
    "blurb": "Light leaks, sparkle, weather, frames, stitch textures and more"
+  },
+  {
+   "kind": "transitions",
+   "catalog": "catalog/transitions.json",
+   "count": 200,
+   "blurb": "Wipes, shapes, glitch, light and crochet-craft cuts between clips"
   },
   {
    "kind": "filters",
    "catalog": "catalog/filters.json",
    "count": 300,
    "blurb": "Colour grades from film stocks to pastel dreams"
+  },
+  {
+   "kind": "stickers",
+   "catalog": "catalog/stickers.json",
+   "count": 424,
+   "blurb": "Animated stickers: Jem's channel badges, social buttons, crochet words, doodles"
+  },
+  {
+   "kind": "lowerthirds",
+   "catalog": "catalog/lowerthirds.json",
+   "count": 120,
+   "blurb": "Animated name and title cards for your intros"
+  },
+  {
+   "kind": "backgrounds",
+   "catalog": "catalog/backgrounds.json",
+   "count": 301,
+   "blurb": "Photos, gradients and patterns to put behind your clips"
+  },
+  {
+   "kind": "music",
+   "catalog": "catalog/music.json",
+   "count": 97,
+   "blurb": "Original and free background music, loops, intros and outros"
+  },
+  {
+   "kind": "sounds",
+   "catalog": "catalog/sounds.json",
+   "count": 562,
+   "blurb": "Rain, ambience, whooshes, pops, chimes and every kind of sound effect"
   },
   {
    "kind": "fonts",
@@ -35,7 +71,7 @@
   {
    "kind": "themes",
    "catalog": "catalog/themes.json",
-   "count": 100,
+   "count": 200,
    "blurb": "Recolour VidJem, with particles drifting behind the glass"
   },
   {
@@ -57,13 +93,73 @@
    ]
   },
   {
-   "title": "A theme for every mood",
-   "line": "Recolour VidJem, with hearts, petals, snow or yarn drifting behind",
-   "kicker": "Themes",
-   "item": "themes/sthm_rose_hearts",
+   "title": "Rain, sea and fireside",
+   "line": "562 sounds: rain loops, ambience and every kind of effect",
+   "kicker": "Sounds",
+   "item": "sounds/ssn_rain_rain_on_a_tin_roof",
    "colors": [
-    4293943954,
-    4289960690
+    4280236639,
+    4286568680
+   ]
+  },
+  {
+   "title": "Jem's channel stickers",
+   "line": "YouTube, Instagram and TikTok badges with her name, animated",
+   "kicker": "Stickers",
+   "item": "stickers/svs_yt_button",
+   "colors": [
+    4292879423,
+    4294942407
+   ]
+  },
+  {
+   "title": "Dark themes are here",
+   "line": "Midnight, noir, velvet, neon and aurora, plus a hundred light ones",
+   "kicker": "Themes",
+   "item": "themes/sthm_aurora",
+   "colors": [
+    4278915110,
+    4281197256
+   ]
+  },
+  {
+   "title": "Transitions with a twist",
+   "line": "200 cuts: glitch, shapes, light leaks and crochet craft",
+   "kicker": "Transitions",
+   "item": "transitions/str_cr_granny_grid",
+   "colors": [
+    4283053959,
+    4294937280
+   ]
+  },
+  {
+   "title": "Music for every make",
+   "line": "Lo-fi, acoustic, piano, upbeat and channel intros",
+   "kicker": "Music",
+   "item": "music/smu_easy_afternoon",
+   "colors": [
+    4280949598,
+    4294951237
+   ]
+  },
+  {
+   "title": "Backgrounds",
+   "line": "Pets, flowers, skies, cosy corners, gradients and patterns",
+   "kicker": "Backgrounds",
+   "item": "backgrounds/sbg_p_birds_00",
+   "colors": [
+    4294947793,
+    4291409663
+   ]
+  },
+  {
+   "title": "Introduce yourself",
+   "line": "120 animated name cards",
+   "kicker": "Lower thirds",
+   "item": "lowerthirds/slt_split_bars_1",
+   "colors": [
+    4279509309,
+    4294934379
    ]
   },
   {
@@ -132,30 +228,30 @@
    "title": "New this week",
    "line": "Fresh in the Store",
    "items": [
-    "templates/stp_hook_nobody_told",
-    "templates/stp_reveal_bloom_cardi",
-    "templates/stp_haul_market_finds",
-    "templates/stp_market_christmas_fair",
-    "templates/stp_cozy_sunday_slow",
-    "templates/stp_ba_frogged",
-    "templates/stp_steps_granny_square",
-    "templates/stp_gift_new_baby",
-    "templates/stp_holiday_valentine",
-    "templates/stp_diary_lilac_page",
-    "templates/stp_kinetic_make_it",
-    "templates/stp_cine_seasons",
-    "templates/stp_quote_hands",
-    "templates/stp_top_tools",
-    "templates/stp_collage_bubblegum",
-    "templates/stp_drop_stash_flash",
-    "templates/stp_shop_restock",
-    "templates/stp_bts_photo_shoot",
-    "templates/stp_facts_word",
-    "templates/stp_quick_portrait_wip",
-    "effects/sfx_sunrise_leak",
-    "effects/sfx_wish_stars",
+    "stickers/svs_dd_arrow_ink",
+    "sounds/ssn_tom",
+    "transitions/str_crosshatch",
+    "sounds/ssn_f_notification_05",
+    "sounds/ssn_rain_rain_heard_indoors",
+    "sounds/ssn_f_applause_03",
+    "thumbnails/sth2_spotlight_pistachio",
+    "backgrounds/sbg_p_forest_01",
+    "sounds/ssn_rain_rolling_thunder",
+    "backgrounds/sbg_aurora_05",
+    "stickers/svs_cw_yarn_over_patch",
+    "sounds/ssn_amb_ocean_waves",
+    "thumbnails/sth_magazine_blush",
     "effects/sfx_gold_map",
-    "effects/sfx_mirror_right"
+    "music/smu_quiet_hands",
+    "sounds/ssn_f_laugh_00",
+    "lowerthirds/slt_underline_draw_3",
+    "effects/sfx_moon_glow",
+    "effects/sfx_pencil_shade",
+    "effects/sfx_fireflies",
+    "backgrounds/sbg_paper_02",
+    "music/smu_jingle_ta_da_outro",
+    "lowerthirds/slt_yarn_string_3",
+    "stickers/svs_ic_hook_gold"
    ]
   },
   {
@@ -193,7 +289,8 @@
     "templates/stp_cozy_sunday_slow",
     "templates/stp_cozy_candle_light",
     "templates/stp_cozy_first_snow",
-    "themes/sthm_honey_yarn"
+    "themes/sthm_mocha",
+    "sounds/ssn_amb_fireplace"
    ]
   },
   {
@@ -205,13 +302,7 @@
     "filters/sfl_mint_milk",
     "filters/sfl_sky_milk",
     "filters/sfl_butter_milk",
-    "filters/sfl_unicorn",
-    "themes/sthm_lilac_sparkle",
-    "themes/sthm_lilac_hearts",
-    "themes/sthm_lilac_glow",
-    "themes/sthm_lilac_butterflies",
-    "themes/sthm_lavender_sparkle",
-    "themes/sthm_lavender_hearts"
+    "filters/sfl_unicorn"
    ]
   },
   {
@@ -304,21 +395,21 @@
    "title": "Thumbnail starters",
    "line": "One of every layout",
    "items": [
+    "thumbnails/sth2_torn_paper_tomato_cream",
+    "thumbnails/sth2_phone_screen_sunset",
+    "thumbnails/sth2_sticker_pile_noir_gold",
+    "thumbnails/sth2_six_grid_rose_gold",
+    "thumbnails/sth2_spotlight_plum_mustard",
+    "thumbnails/sth2_breaking_news_blush",
+    "thumbnails/sth2_pattern_card_lemon_burst",
+    "thumbnails/sth2_comic_page_berry",
+    "thumbnails/sth2_step_timeline_terracotta",
+    "thumbnails/sth2_workshop_ticket_forest",
     "thumbnails/sth_split_panel_lilac_pop",
     "thumbnails/sth_hero_right_cream_serif",
     "thumbnails/sth_bottom_bar_grape",
     "thumbnails/sth_polaroid_pair_oat",
-    "thumbnails/sth_before_after_paper",
-    "thumbnails/sth_circle_portrait_blush",
-    "thumbnails/sth_big_number_noir_gold",
-    "thumbnails/sth_centre_banner_coral_reef",
-    "thumbnails/sth_magazine_pistachio",
-    "thumbnails/sth_tutorial_card_midnight",
-    "thumbnails/sth_three_up_candy",
-    "thumbnails/sth_diagonal_steel",
-    "thumbnails/sth_neon_glow_royal",
-    "thumbnails/sth_price_tag_sunset",
-    "thumbnails/sth_speech_bubble_cherry"
+    "thumbnails/sth_before_after_paper"
    ]
   },
   {
@@ -353,6 +444,236 @@
     "skins/ssk_pistachio_aurora",
     "skins/ssk_periwinkle_neon",
     "skins/ssk_chalk_classic"
+   ]
+  },
+  {
+   "title": "Jem OfDa Nile",
+   "line": "Channel stickers for YouTube, Instagram and TikTok",
+   "items": [
+    "stickers/svs_yt_pill_lilac",
+    "stickers/svs_yt_pill_rose",
+    "stickers/svs_yt_pill_mint",
+    "stickers/svs_yt_pill_sunny",
+    "stickers/svs_yt_pill_sky",
+    "stickers/svs_yt_pill_peach",
+    "stickers/svs_yt_button",
+    "stickers/svs_yt_tile",
+    "stickers/svs_yt_findme",
+    "stickers/svs_yt_neon",
+    "stickers/svs_yt_sparkle",
+    "stickers/svs_ig_pill_lilac",
+    "stickers/svs_ig_pill_rose",
+    "stickers/svs_ig_pill_mint"
+   ]
+  },
+  {
+   "title": "Rain, rain, rain",
+   "line": "Loops for sleepy, cosy videos",
+   "items": [
+    "sounds/ssn_rain_after_the_rain",
+    "sounds/ssn_rain_cosy_attic_rain",
+    "sounds/ssn_rain_downpour",
+    "sounds/ssn_rain_drizzle",
+    "sounds/ssn_rain_gutter_drips",
+    "sounds/ssn_rain_heavy_rain",
+    "sounds/ssn_rain_light_rain",
+    "sounds/ssn_rain_monsoon",
+    "sounds/ssn_rain_night_storm",
+    "sounds/ssn_rain_puddle_drops",
+    "sounds/ssn_rain_rain_heard_indoors",
+    "sounds/ssn_rain_rain_and_wind",
+    "sounds/ssn_rain_rain_in_the_garden",
+    "sounds/ssn_rain_rain_on_glass"
+   ]
+  },
+  {
+   "title": "Glitch cuts",
+   "line": "Transitions that break up",
+   "items": [
+    "transitions/str_gx_scan_roll",
+    "transitions/str_gx_crt_off",
+    "transitions/str_gx_hologram",
+    "transitions/str_gx_pixel_sort",
+    "transitions/str_gx_jpeg",
+    "transitions/str_gx_chroma_wave",
+    "transitions/str_gx_noise_burst",
+    "transitions/str_gx_stutter",
+    "transitions/str_gx_digital_rain",
+    "transitions/str_gx_vhs_tracking",
+    "transitions/str_gx_split_screen",
+    "transitions/str_gx_invert_flash"
+   ]
+  },
+  {
+   "title": "Crochet craft transitions",
+   "line": "Knit rows, granny grids, yarn wind",
+   "items": [
+    "transitions/str_cr_knit_rows",
+    "transitions/str_cr_granny_grid",
+    "transitions/str_cr_yarn_spiral",
+    "transitions/str_cr_cross_stitch",
+    "transitions/str_cr_lace",
+    "transitions/str_cr_chain",
+    "transitions/str_cr_buttons",
+    "transitions/str_cr_patchwork",
+    "transitions/str_cr_hoop",
+    "transitions/str_cr_ribbon",
+    "transitions/str_cr_pompom",
+    "transitions/str_cr_scissors"
+   ]
+  },
+  {
+   "title": "Whoosh, pop and ding",
+   "line": "Sound effects for edits",
+   "items": [
+    "sounds/ssn_airy_whoosh",
+    "sounds/ssn_cinematic_cut",
+    "sounds/ssn_deep_whoosh",
+    "sounds/ssn_fast_whoosh",
+    "sounds/ssn_heavy_pass_by",
+    "sounds/ssn_long_whoosh",
+    "sounds/ssn_balloon_pop",
+    "sounds/ssn_bubble_pop",
+    "sounds/ssn_button_click",
+    "sounds/ssn_cork_pop",
+    "sounds/ssn_bell_toll",
+    "sounds/ssn_bright_chime",
+    "sounds/ssn_celebrate",
+    "sounds/ssn_ding"
+   ]
+  },
+  {
+   "title": "Lo-fi to stitch to",
+   "line": "Original background music",
+   "items": [
+    "music/smu_cardigan_weather",
+    "music/smu_late_night_loops",
+    "music/smu_rainy_window_study",
+    "music/smu_slow_purl",
+    "music/smu_soft_focus",
+    "music/smu_sunday_stitches",
+    "music/smu_tea_and_tension",
+    "music/smu_yarn_cafe",
+    "music/smu_easy_afternoon",
+    "music/smu_front_row_seat",
+    "music/smu_market_morning",
+    "music/smu_picnic_blanket"
+   ]
+  },
+  {
+   "title": "Intros and outros",
+   "line": "Short channel jingles",
+   "items": [
+    "music/smu_jingle_bye_for_now",
+    "music/smu_jingle_channel_logo",
+    "music/smu_jingle_hello_friends",
+    "music/smu_jingle_new_pattern_alert",
+    "music/smu_jingle_quick_hello",
+    "music/smu_jingle_see_you_next_time",
+    "music/smu_jingle_sparkle_intro",
+    "music/smu_jingle_ta_da_outro",
+    "music/smu_jingle_that_s_a_wrap",
+    "music/smu_jingle_welcome_back"
+   ]
+  },
+  {
+   "title": "Cute pets",
+   "line": "Kittens, puppies and bunnies",
+   "items": [
+    "backgrounds/sbg_p_birds_00",
+    "backgrounds/sbg_p_birds_01",
+    "backgrounds/sbg_p_bunny_01",
+    "backgrounds/sbg_p_bunny_02",
+    "backgrounds/sbg_p_bunny_03",
+    "backgrounds/sbg_p_dog_00",
+    "backgrounds/sbg_p_dog_01",
+    "backgrounds/sbg_p_dog_03",
+    "backgrounds/sbg_p_kitten_01",
+    "backgrounds/sbg_p_kitten_02",
+    "backgrounds/sbg_p_kitten_03",
+    "backgrounds/sbg_p_kitten_04"
+   ]
+  },
+  {
+   "title": "Gradients and patterns",
+   "line": "Clean backdrops in every colour",
+   "items": [
+    "backgrounds/sbg_soft_01",
+    "backgrounds/sbg_soft_02",
+    "backgrounds/sbg_soft_03",
+    "backgrounds/sbg_soft_04",
+    "backgrounds/sbg_soft_05",
+    "backgrounds/sbg_soft_06",
+    "backgrounds/sbg_soft_07",
+    "backgrounds/sbg_soft_08",
+    "backgrounds/sbg_pat_dots_blush",
+    "backgrounds/sbg_pat_dots_lemon",
+    "backgrounds/sbg_pat_dots_navy",
+    "backgrounds/sbg_pat_gingham_mint",
+    "backgrounds/sbg_pat_gingham_lilac",
+    "backgrounds/sbg_pat_gingham_terracotta",
+    "backgrounds/sbg_pat_stripes_lemon",
+    "backgrounds/sbg_pat_stripes_navy"
+   ]
+  },
+  {
+   "title": "Dark themes",
+   "line": "Easy on the eyes at night",
+   "items": [
+    "themes/sthm_midnight_pink",
+    "themes/sthm_starlight",
+    "themes/sthm_noir_rose",
+    "themes/sthm_noir_coral",
+    "themes/sthm_deep_sea",
+    "themes/sthm_jellyfish",
+    "themes/sthm_forest_night",
+    "themes/sthm_fern_hollow",
+    "themes/sthm_velvet_plum",
+    "themes/sthm_raspberry_night",
+    "themes/sthm_mocha",
+    "themes/sthm_toffee",
+    "themes/sthm_neon_arcade",
+    "themes/sthm_pixel_party"
+   ]
+  },
+  {
+   "title": "Name cards",
+   "line": "Lower thirds with your name and title",
+   "items": [
+    "lowerthirds/slt_split_bars_1",
+    "lowerthirds/slt_underline_draw_1",
+    "lowerthirds/slt_brackets_1",
+    "lowerthirds/slt_avatar_circle_1",
+    "lowerthirds/slt_glass_card_1",
+    "lowerthirds/slt_neon_frame_1",
+    "lowerthirds/slt_sticker_label_1",
+    "lowerthirds/slt_handwritten_1",
+    "lowerthirds/slt_social_handle_1",
+    "lowerthirds/slt_stacked_blocks_1",
+    "lowerthirds/slt_gradient_pill_1",
+    "lowerthirds/slt_minimal_line_1",
+    "lowerthirds/slt_ribbon_banner_1",
+    "lowerthirds/slt_yarn_string_1"
+   ]
+  },
+  {
+   "title": "Brand-new effects",
+   "line": "Smart light, depth, neon edges and more",
+   "items": [
+    "effects/sfx_clarity",
+    "effects/sfx_even_light",
+    "effects/sfx_hdr_pop",
+    "effects/sfx_shadow_lift",
+    "effects/sfx_highlight_rescue",
+    "effects/sfx_neon_pink_lines",
+    "effects/sfx_neon_cyan_lines",
+    "effects/sfx_gold_lines",
+    "effects/sfx_lilac_lines",
+    "effects/sfx_comic_ink",
+    "effects/sfx_doily_frame",
+    "effects/sfx_blanket_stripes",
+    "effects/sfx_pom_pom_bokeh",
+    "effects/sfx_yarn_wrap_border"
    ]
   }
  ]
