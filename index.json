@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-14",
  "kinds": [
   {
@@ -47,7 +47,7 @@
   {
    "kind": "backgrounds",
    "catalog": "catalog/backgrounds.json",
-   "count": 301,
+   "count": 300,
    "blurb": "Photos, gradients and patterns to put behind your clips"
   },
   {

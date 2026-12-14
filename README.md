@@ -13,7 +13,7 @@ VidJem reads this repository directly: there is nothing to install here.
 | Filters | 300 |
 | Stickers | 424 |
 | Lower thirds | 120 |
-| Backgrounds | 301 |
+| Backgrounds | 300 |
 | Music | 97 |
 | Sounds | 562 |
 | Fonts | 281 |
