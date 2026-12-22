@@ -6,7 +6,7 @@ VidJem reads this repository directly: there is nothing to install here.
 
 | Kind | Items |
 |---|---|
-| Templates | 200 |
+| Templates | 400 |
 | Thumbnails | 400 |
 | Effects | 400 |
 | Transitions | 200 |
@@ -23,7 +23,8 @@ VidJem reads this repository directly: there is nothing to install here.
 ## Layout
 
 - `index.json`: the Store's front page (featured banners, shelves) and where each catalogue lives.
-- `catalog/<kind>.json`: every item, with what the app needs to preview it before download.
+- `catalog/<kind>.json`: every item, with what the app needs to preview it before download. `catalog/templates2.json`
+  holds the templates that need VidJem 2.9.0 or newer (listed under `more` in the index).
 - `items/<kind>/<id>.zip`: what the app downloads. Each holds `item.json`; fonts also hold `font.ttf` and their licence.
 - `items/backgrounds/<id>.webp`, `items/music/<id>.mp3`, `items/sounds/<id>.mp3`: media, downloaded as the file itself.
 - `previews/fonts/`: each font's name set in the font itself. `previews/backgrounds/`: small pictures of the backgrounds.

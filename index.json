@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-12-21",
+ "version": 7,
+ "updated": "2026-12-22",
  "kinds": [
   {
    "kind": "templates",
@@ -81,15 +81,32 @@
    "blurb": "New finishes for the Sound and Mic Studio"
   }
  ],
+ "more": [
+  {
+   "kind": "templates",
+   "catalog": "catalog/templates2.json",
+   "count": 200
+  }
+ ],
  "featured": [
   {
-   "title": "Lofi Beats",
-   "line": "201 instrumentals by CRIMELAB357 for rain, study and slow stitching",
-   "kicker": "New collection",
-   "item": "music/smu_lofi_drip_theory",
+   "title": "Two hundred new templates",
+   "line": "Editorial, bento, film frames, scrapbook and more, in every shape",
+   "kicker": "New templates",
+   "item": "templates/stu_ed_cover",
    "colors": [
-    4281017440,
-    4293233308
+    4279964976,
+    4294924854
+   ]
+  },
+  {
+   "title": "Your shop, on screen",
+   "line": "Product cards, swing tags and lookbook rails",
+   "kicker": "New templates",
+   "item": "templates/stu_sh_product",
+   "colors": [
+    4282067596,
+    4291409663
    ]
   },
   {
@@ -150,6 +167,16 @@
    "colors": [
     4280949598,
     4294951237
+   ]
+  },
+  {
+   "title": "Lofi Beats",
+   "line": "201 instrumentals by CRIMELAB357 for rain, study and slow stitching",
+   "kicker": "Music",
+   "item": "music/smu_lofi_drip_theory",
+   "colors": [
+    4281017440,
+    4293233308
    ]
   },
   {
@@ -235,27 +262,30 @@
  ],
  "shelves": [
   {
-   "title": "Lofi Beats",
-   "line": "201 instrumentals by CRIMELAB357",
+   "title": "New templates",
+   "line": "Twenty fresh collections",
    "items": [
-    "music/smu_lofi_drip_theory",
-    "music/smu_lofi_after_hours",
-    "music/smu_lofi_night_owl_notes",
-    "music/smu_lofi_porchlight_early",
-    "music/smu_lofi_working_title",
-    "music/smu_lofi_slow_vibrato",
-    "music/smu_lofi_stay_a_little",
-    "music/smu_lofi_half_remembered",
-    "music/smu_lofi_the_sky_can_wait",
-    "music/smu_lofi_balcony_smoke_signals",
-    "music/smu_lofi_borrowed_books",
-    "music/smu_lofi_oat_milk_skies",
-    "music/smu_lofi_mind_like_water",
-    "music/smu_lofi_amber_keys",
-    "music/smu_lofi_matching_mugs",
-    "music/smu_lofi_tape_hiss_heaven"
-   ],
-   "more": "music/Lofi Beats"
+    "templates/stu_ed_cover",
+    "templates/stu_sw_form",
+    "templates/stu_be_tiles",
+    "templates/stu_sp_this_that",
+    "templates/stu_fi_roll",
+    "templates/stu_vf_tape_rec",
+    "templates/stu_mu_player",
+    "templates/stu_se_search_grid",
+    "templates/stu_ch_texts",
+    "templates/stu_wi_desktop",
+    "templates/stu_sc_torn",
+    "templates/stu_ti_ticket",
+    "templates/stu_bt_beat_words",
+    "templates/stu_mi_quiet",
+    "templates/stu_ci_opening",
+    "templates/stu_cb_disc",
+    "templates/stu_st_step_cards",
+    "templates/stu_da_hours",
+    "templates/stu_yk_starry",
+    "templates/stu_sh_product"
+   ]
   },
   {
    "title": "New this week",
@@ -591,6 +621,73 @@
     "music/smu_front_row_seat",
     "music/smu_market_morning",
     "music/smu_picnic_blanket"
+   ]
+  },
+  {
+   "title": "Lofi Beats",
+   "line": "201 instrumentals by CRIMELAB357",
+   "items": [
+    "music/smu_lofi_drip_theory",
+    "music/smu_lofi_after_hours",
+    "music/smu_lofi_night_owl_notes",
+    "music/smu_lofi_porchlight_early",
+    "music/smu_lofi_working_title",
+    "music/smu_lofi_slow_vibrato",
+    "music/smu_lofi_stay_a_little",
+    "music/smu_lofi_half_remembered",
+    "music/smu_lofi_the_sky_can_wait",
+    "music/smu_lofi_balcony_smoke_signals",
+    "music/smu_lofi_borrowed_books",
+    "music/smu_lofi_oat_milk_skies",
+    "music/smu_lofi_mind_like_water",
+    "music/smu_lofi_amber_keys",
+    "music/smu_lofi_matching_mugs",
+    "music/smu_lofi_tape_hiss_heaven"
+   ],
+   "more": "music/Lofi Beats"
+  },
+  {
+   "title": "Made for wide screens",
+   "line": "16:9, 21:9 and 2.35:1 templates",
+   "items": [
+    "templates/stu_ci_opening",
+    "templates/stu_fi_contact",
+    "templates/stu_vf_cam_wide",
+    "templates/stu_mu_player_wide",
+    "templates/stu_wi_desk_wide",
+    "templates/stu_ti_pass_wide",
+    "templates/stu_ci_scope",
+    "templates/stu_st_step_wide",
+    "templates/stu_ed_wool_paper",
+    "templates/stu_sw_system",
+    "templates/stu_be_studio_tiles",
+    "templates/stu_sp_side_by",
+    "templates/stu_se_search_wide",
+    "templates/stu_bt_wide_words",
+    "templates/stu_mi_margin",
+    "templates/stu_yk_pop_wide"
+   ]
+  },
+  {
+   "title": "Square and portrait",
+   "line": "Templates for the feed",
+   "items": [
+    "templates/stu_ed_loop_mag",
+    "templates/stu_sp_slant",
+    "templates/stu_ch_mum_chat",
+    "templates/stu_bt_statement",
+    "templates/stu_cb_halves",
+    "templates/stu_yk_sky_star",
+    "templates/stu_fi_darkroom",
+    "templates/stu_mu_album",
+    "templates/stu_ti_market_pass",
+    "templates/stu_da_followers",
+    "templates/stu_sw_unit",
+    "templates/stu_sp_twin",
+    "templates/stu_vf_cute_cam",
+    "templates/stu_se_search_why",
+    "templates/stu_wi_folder",
+    "templates/stu_ti_raffle"
    ]
   },
   {
