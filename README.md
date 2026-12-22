@@ -14,7 +14,7 @@ VidJem reads this repository directly: there is nothing to install here.
 | Stickers | 424 |
 | Lower thirds | 120 |
 | Backgrounds | 300 |
-| Music | 97 |
+| Music | 298 |
 | Sounds | 562 |
 | Fonts | 281 |
 | Themes | 200 |
@@ -37,6 +37,7 @@ Every download is checked against the size and SHA-256 listed in its catalogue.
 - Photos, music and sounds marked with a credit are free works found through [Openverse](https://openverse.org): each is
   CC0 (public domain dedication) or marked public domain at its source, and its catalogue entry names the title, the
   creator and the page it came from. No permission is needed to use them; the credit is a courtesy.
+- The Lofi Beats collection (`items/music/smu_lofi_*.mp3`) belongs to CRIMELAB357.
 - Everything else (templates, thumbnail layouts, effects, transitions, filters, stickers, lower thirds, generated
   backgrounds, generated music and sounds, themes, skins) is original work made for VidJem. The YouTube, Instagram and
   TikTok marks in the channel stickers are simple drawings of those platforms' icons, for linking to the creator's own

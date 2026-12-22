@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-21",
  "kinds": [
   {
    "kind": "templates",
@@ -53,8 +53,8 @@
   {
    "kind": "music",
    "catalog": "catalog/music.json",
-   "count": 97,
-   "blurb": "Original and free background music, loops, intros and outros"
+   "count": 298,
+   "blurb": "Lofi beats by CRIMELAB357, background music, loops, intros and outros"
   },
   {
    "kind": "sounds",
@@ -82,6 +82,16 @@
   }
  ],
  "featured": [
+  {
+   "title": "Lofi Beats",
+   "line": "201 instrumentals by CRIMELAB357 for rain, study and slow stitching",
+   "kicker": "New collection",
+   "item": "music/smu_lofi_drip_theory",
+   "colors": [
+    4281017440,
+    4293233308
+   ]
+  },
   {
    "title": "Hook them in one second",
    "line": "Ten scroll-stopping openers, ready for your clips",
@@ -225,33 +235,56 @@
  ],
  "shelves": [
   {
+   "title": "Lofi Beats",
+   "line": "201 instrumentals by CRIMELAB357",
+   "items": [
+    "music/smu_lofi_drip_theory",
+    "music/smu_lofi_after_hours",
+    "music/smu_lofi_night_owl_notes",
+    "music/smu_lofi_porchlight_early",
+    "music/smu_lofi_working_title",
+    "music/smu_lofi_slow_vibrato",
+    "music/smu_lofi_stay_a_little",
+    "music/smu_lofi_half_remembered",
+    "music/smu_lofi_the_sky_can_wait",
+    "music/smu_lofi_balcony_smoke_signals",
+    "music/smu_lofi_borrowed_books",
+    "music/smu_lofi_oat_milk_skies",
+    "music/smu_lofi_mind_like_water",
+    "music/smu_lofi_amber_keys",
+    "music/smu_lofi_matching_mugs",
+    "music/smu_lofi_tape_hiss_heaven"
+   ],
+   "more": "music/Lofi Beats"
+  },
+  {
    "title": "New this week",
    "line": "Fresh in the Store",
    "items": [
-    "stickers/svs_dd_arrow_ink",
-    "sounds/ssn_tom",
-    "transitions/str_crosshatch",
-    "sounds/ssn_f_notification_05",
-    "sounds/ssn_rain_rain_heard_indoors",
-    "sounds/ssn_f_applause_03",
-    "thumbnails/sth2_spotlight_pistachio",
-    "backgrounds/sbg_p_forest_01",
-    "sounds/ssn_rain_rolling_thunder",
-    "backgrounds/sbg_aurora_05",
-    "stickers/svs_cw_yarn_over_patch",
-    "sounds/ssn_amb_ocean_waves",
-    "thumbnails/sth_magazine_blush",
-    "effects/sfx_gold_map",
-    "music/smu_quiet_hands",
-    "sounds/ssn_f_laugh_00",
-    "lowerthirds/slt_underline_draw_3",
-    "effects/sfx_moon_glow",
-    "effects/sfx_pencil_shade",
-    "effects/sfx_fireflies",
-    "backgrounds/sbg_paper_02",
-    "music/smu_jingle_ta_da_outro",
+    "sounds/ssn_low_tom",
+    "transitions/str_iris_moon_close",
+    "stickers/svs_name_script_swash_sunny",
+    "sounds/ssn_f_sparkle_04",
+    "thumbnails/sth2_comic_page_cream_serif",
+    "stickers/svs_cw_custom_orders_patch",
+    "sounds/ssn_f_magic_04",
+    "lowerthirds/slt_speech_bubble_1",
+    "transitions/str_ribbed_glass",
+    "stickers/svs_bd_easy_star",
+    "thumbnails/sth_circle_portrait_rose_gold",
+    "backgrounds/sbg_bold_05",
+    "lowerthirds/slt_glass_card_1",
+    "transitions/str_cr_chain",
+    "sounds/ssn_f_cartoon_02",
+    "sounds/ssn_f_whoosh_10",
+    "effects/sfx_wish_stars",
+    "sounds/ssn_twinkle",
     "lowerthirds/slt_yarn_string_3",
-    "stickers/svs_ic_hook_gold"
+    "transitions/str_cr_pompom",
+    "effects/sfx_double_line",
+    "stickers/svs_ig_pill_rose",
+    "backgrounds/sbg_p_puppy_02",
+    "backgrounds/sbg_pat_waves_lemon"
    ]
   },
   {
