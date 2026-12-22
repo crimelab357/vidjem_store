@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "updated": "2026-12-22",
  "kinds": [
   {
@@ -41,13 +41,13 @@
   {
    "kind": "lowerthirds",
    "catalog": "catalog/lowerthirds.json",
-   "count": 120,
+   "count": 400,
    "blurb": "Animated name and title cards for your intros"
   },
   {
    "kind": "backgrounds",
    "catalog": "catalog/backgrounds.json",
-   "count": 300,
+   "count": 400,
    "blurb": "Photos, gradients and patterns to put behind your clips"
   },
   {
@@ -89,6 +89,26 @@
   }
  ],
  "featured": [
+  {
+   "title": "Name cards with a story",
+   "line": "280 new lower thirds, 400 in all, every one animated",
+   "kicker": "New lower thirds",
+   "item": "lowerthirds/slt_live_island_1",
+   "colors": [
+    4279509309,
+    4294934379
+   ]
+  },
+  {
+   "title": "Knit, silk and sunlight",
+   "line": "A hundred new backgrounds: sweaters, granny squares, paper cut and window light",
+   "kicker": "New backgrounds",
+   "item": "backgrounds/sbg_x_knit_hearts",
+   "colors": [
+    4286196292,
+    4294362313
+   ]
+  },
   {
    "title": "Two hundred new templates",
    "line": "Editorial, bento, film frames, scrapbook and more, in every shape",
@@ -190,16 +210,6 @@
    ]
   },
   {
-   "title": "Introduce yourself",
-   "line": "120 animated name cards",
-   "kicker": "Lower thirds",
-   "item": "lowerthirds/slt_split_bars_1",
-   "colors": [
-    4279509309,
-    4294934379
-   ]
-  },
-  {
    "title": "Film looks, made original",
    "line": "Thirty grading collections, three hundred looks",
    "kicker": "Filters",
@@ -288,33 +298,87 @@
    ]
   },
   {
+   "title": "New name cards",
+   "line": "Forty fresh designs in seven versions each",
+   "items": [
+    "lowerthirds/slt_live_island_1",
+    "lowerthirds/slt_now_playing_1",
+    "lowerthirds/slt_heads_up_1",
+    "lowerthirds/slt_subscribe_card_1",
+    "lowerthirds/slt_follow_me_1",
+    "lowerthirds/slt_verified_1",
+    "lowerthirds/slt_viewfinder_1",
+    "lowerthirds/slt_search_bar_1",
+    "lowerthirds/slt_pop_up_window_1",
+    "lowerthirds/slt_terminal_1",
+    "lowerthirds/slt_pixel_quest_1",
+    "lowerthirds/slt_ticket_stub_1",
+    "lowerthirds/slt_washi_tape_1",
+    "lowerthirds/slt_torn_paper_1",
+    "lowerthirds/slt_stitched_patch_1",
+    "lowerthirds/slt_granny_square_1",
+    "lowerthirds/slt_crochet_chain_1",
+    "lowerthirds/slt_bunting_1",
+    "lowerthirds/slt_swiss_block_1",
+    "lowerthirds/slt_hello_i_m_1",
+    "lowerthirds/slt_name_tag_1",
+    "lowerthirds/slt_highlighter_1",
+    "lowerthirds/slt_paint_stroke_1",
+    "lowerthirds/slt_broadcast_1"
+   ]
+  },
+  {
+   "title": "New backgrounds",
+   "line": "Knit, silk, paper cut, sunlight and more",
+   "items": [
+    "backgrounds/sbg_x_knit_oat",
+    "backgrounds/sbg_x_knit_navy",
+    "backgrounds/sbg_x_knit_fair",
+    "backgrounds/sbg_x_granny_night",
+    "backgrounds/sbg_x_ripple_candy",
+    "backgrounds/sbg_x_silk_lilac",
+    "backgrounds/sbg_x_sun_window",
+    "backgrounds/sbg_x_sun_blinds",
+    "backgrounds/sbg_x_cut_peach",
+    "backgrounds/sbg_x_cut_forest",
+    "backgrounds/sbg_x_boho_arches",
+    "backgrounds/sbg_x_retro_check",
+    "backgrounds/sbg_x_retro_rings",
+    "backgrounds/sbg_x_wash_rose",
+    "backgrounds/sbg_x_marble_white",
+    "backgrounds/sbg_x_foil_holo",
+    "backgrounds/sbg_x_daisy_blue",
+    "backgrounds/sbg_x_star_puff"
+   ]
+  },
+  {
    "title": "New this week",
    "line": "Fresh in the Store",
    "items": [
-    "sounds/ssn_low_tom",
-    "transitions/str_iris_moon_close",
-    "stickers/svs_name_script_swash_sunny",
-    "sounds/ssn_f_sparkle_04",
-    "thumbnails/sth2_comic_page_cream_serif",
-    "stickers/svs_cw_custom_orders_patch",
-    "sounds/ssn_f_magic_04",
-    "lowerthirds/slt_speech_bubble_1",
-    "transitions/str_ribbed_glass",
-    "stickers/svs_bd_easy_star",
-    "thumbnails/sth_circle_portrait_rose_gold",
-    "backgrounds/sbg_bold_05",
-    "lowerthirds/slt_glass_card_1",
-    "transitions/str_cr_chain",
-    "sounds/ssn_f_cartoon_02",
-    "sounds/ssn_f_whoosh_10",
-    "effects/sfx_wish_stars",
-    "sounds/ssn_twinkle",
-    "lowerthirds/slt_yarn_string_3",
-    "transitions/str_cr_pompom",
-    "effects/sfx_double_line",
-    "stickers/svs_ig_pill_rose",
-    "backgrounds/sbg_p_puppy_02",
-    "backgrounds/sbg_pat_waves_lemon"
+    "lowerthirds/slt_memphis_7",
+    "sounds/ssn_f_rainroof_01",
+    "lowerthirds/slt_scalloped_seal_4",
+    "backgrounds/sbg_p_b_lavender2_00",
+    "backgrounds/sbg_p_b_pampas_00",
+    "transitions/str_crosshatch",
+    "lowerthirds/slt_fine_print_7",
+    "lowerthirds/slt_highlighter_7",
+    "sounds/ssn_tension_build",
+    "lowerthirds/slt_checkerboard_7",
+    "lowerthirds/slt_search_bar_3",
+    "lowerthirds/slt_foil_script_4",
+    "lowerthirds/slt_comic_pop_6",
+    "backgrounds/sbg_x_marble_blush",
+    "backgrounds/sbg_x_ripple_candy",
+    "lowerthirds/slt_live_island_6",
+    "lowerthirds/slt_heads_up_4",
+    "lowerthirds/slt_viewfinder_3",
+    "sounds/ssn_amb_quiet_room",
+    "lowerthirds/slt_drop_a_pin_1",
+    "lowerthirds/slt_crochet_chain_1",
+    "stickers/svs_bd_tip_star",
+    "lowerthirds/slt_swiss_block_2",
+    "lowerthirds/slt_bauhaus_7"
    ]
   },
   {

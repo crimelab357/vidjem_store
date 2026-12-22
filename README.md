@@ -12,8 +12,8 @@ VidJem reads this repository directly: there is nothing to install here.
 | Transitions | 200 |
 | Filters | 300 |
 | Stickers | 424 |
-| Lower thirds | 120 |
-| Backgrounds | 300 |
+| Lower thirds | 400 |
+| Backgrounds | 400 |
 | Music | 298 |
 | Sounds | 562 |
 | Fonts | 281 |
